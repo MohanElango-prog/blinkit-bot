@@ -1,0 +1,9 @@
+.git
+venv
+.venv
+__pycache__
+*.pyc
+*.png
+*.html
+anchor_dump.txt
+firstcry_text.txt
